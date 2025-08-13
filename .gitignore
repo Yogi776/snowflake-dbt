@@ -1,0 +1,105 @@
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+*.log
+
+# Python
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.tox/
+*.egg-info/
+dist/
+build/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS generated files
+.DS_Store*
+Icon?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+test.env
+
+# Node.js (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Compiled and generated files
+*.compiled
+run_results.json
+catalog.json
+index.html
+manifest.json
+partial_parse.msgpack
+graph.gpickle
+graph_summary.json
+semantic_manifest.json
+
+# Database connection files (sensitive)
+profiles.yml
+# Uncomment the line below if you want to ignore all profile files
+# .dbt/
+
+# User-specific files
+.user.yml
+
+# Package manager files
+package-lock.yml
+
+# CI/CD
+.github/workflows/
+.gitlab-ci.yml
+
+# Documentation build
+docs/
+site/
+
+# Secrets and credentials
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
+
+# Large data files
+*.csv.gz
+*.parquet
+*.json.gz
